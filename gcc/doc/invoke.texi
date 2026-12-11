@@ -31010,6 +31010,15 @@ to @samp{zvks} and @samp{zvkg}.
 @tab 1.0
 @tab Ventana integer conditional operations extension.
 
+@item xespv
+@tab 2.2
+@tab Espressif vector extension.  Use @samp{xespv2p1} for version 2.1,
+whose encodings differ.
+
+@item xesploop
+@tab 1.0
+@tab Espressif hardware loop extension.
+
 @end multitable
 
 When @option{-march=} is not specified, use the setting from @option{-mcpu}.
